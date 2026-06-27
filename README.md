@@ -1,33 +1,16 @@
-# Micro-lending-and-Peer-Finance-Platform
-This project is an industry-aligned Peer-to-Peer (P2P) Micro-lending and Finance Platform built as a functional Minimum Viable Product (MVP).
+# React + Vite
 
-An industry-aligned, decentralized Peer-to-Peer (P2P) finance application built as a functional Minimum Viable Product (MVP). The platform directly connects individuals looking for capital (Borrowers) with individuals looking to invest capital (Lenders), bypassing traditional banking intermediaries with automated risk assessment and amortization tracking.
+This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
-## Core Features
+Currently, two official plugins are available:
 
-* **Dynamic Credit Risk Matrix:** Simulates a financial data pipeline to calculate an automated credit score upon registration, dynamically assigning interest rate tiers based on profile risk.
-* **Automated Amortization Engine:** Instantly calculates monthly principal and dynamic interest payments upon loan funding, generating a date-tracked repayment ledger.
-* **Granular Role-Based Security:** Implements JSON Web Tokens (JWT) and custom authorization middleware to strictly separate Borrower and Lender actions.
-* **Minimalist Institutional UI:** A clean, production-standard administrative dashboard built with React components and real-time state management.
+- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
+- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## Tech Stack (MERN)
+## React Compiler
 
-* **Frontend:** React (Native state handling with Hooks, Inline Component Architecture)
-* **Backend:** Node.js, Express.js (RESTful Routing, Custom Auth Middleware)
-* **Database:** MongoDB via Mongoose ODM (Relational Schema Modeling)
+The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
----
+## Expanding the ESLint configuration
 
-## Repository Structure
-
-```text
-micro-lending-platform/
-├── backend/
-│   ├── models.js          # Mongoose database schemas
-│   ├── server.js          # Express API server & business logic
-│   └── .env               # Environment configuration (Local only)
-├── frontend/
-│   ├── src/
-│   │   └── App.js         # Unified client dashboard application
-│   └── package.json
-└── README.md
+If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
